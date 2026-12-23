@@ -6,7 +6,7 @@
 - 💻 Passionate about Software Engineering and building cool projects.
 
 ### 🛠️ Tech Stack
-- *Languages:* Java, Python, C++
+- *Languages:HTML, CSS, JAVASCRIPT, PYTHON AND SQL
 - *Focus:* Web Development & System Design
 
 ### 📫 Connect with me
